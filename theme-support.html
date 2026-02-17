@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Butterfly AI Gadgets Theme Support</title>
+  <meta name="description" content="Support form for Butterfly AI Gadgets Shopify theme customers.">
+  <style>
+    :root{
+      --bg:#0d1426; --panel:#121d35; --line:#2a3b66; --text:#e7edff; --muted:#b8c5e8;
+      --brand:#37d2ff; --brand2:#8d84ff; --ok:#29cf8f; --max:900px;
+    }
+    *{box-sizing:border-box} body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#132141);color:var(--text)}
+    .wrap{max-width:var(--max);margin:auto;padding:24px}
+    .hero,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px}
+    .hero{padding:26px;margin-bottom:16px}
+    .card{padding:20px}
+    h1,h2,h3{margin:0 0 10px;line-height:1.25}
+    p,li,label{color:var(--muted)}
+    a{color:var(--brand)}
+    .grid{display:grid;gap:14px}
+    .g2{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    label span{display:block;margin-bottom:6px;color:var(--text);font-weight:600}
+    input,select,textarea{
+      width:100%;padding:11px 12px;border:1px solid #35508b;border-radius:10px;background:#0f1a32;color:var(--text)
+    }
+    textarea{min-height:140px;resize:vertical}
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    button{
+      padding:11px 16px;border-radius:10px;border:1px solid transparent;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#081122;font-weight:700;cursor:pointer
+    }
+    .btn-muted{background:transparent;border-color:#3d5aa0;color:var(--text)}
+    .note{padding:10px 12px;background:#0f1b34;border-left:3px solid var(--brand);border-radius:8px}
+    .small{font-size:14px}
+    .ok{color:var(--ok)}
+    ul{margin:8px 0 0 18px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Theme Support</h1>
+      <p>Use this form to request help for the Butterfly AI Gadgets Shopify theme.</p>
+      <p class="small">Typical response time: <strong>1-2 business days</strong>.</p>
+    </section>
+
+    <section class="card" style="margin-bottom:14px">
+      <h2>Support Scope</h2>
+      <ul>
+        <li class="ok">Theme setup and configuration help</li>
+        <li class="ok">Bug reports on unmodified theme code</li>
+        <li class="ok">Compatibility checks with standard Shopify features</li>
+        <li>Custom development and third-party app conflicts may require paid customization</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Submit a Request</h2>
+
+      <form action="/support-submit.php" method="post">
+        <div class="grid g2">
+          <label>
+            <span>Full name *</span>
+            <input type="text" name="name" required>
+          </label>
+
+          <label>
+            <span>Email address *</span>
+            <input type="email" name="email" required>
+          </label>
+        </div>
+
+        <div class="grid g2">
+          <label>
+            <span>Store URL (myshopify.com) *</span>
+            <input type="url" name="store_url" placeholder="https://your-store.myshopify.com" required>
+          </label>
+
+          <label>
+            <span>Theme version *</span>
+            <input type="text" name="theme_version" value="1.0.0" required>
+          </label>
+        </div>
+
+        <div class="grid g2">
+          <label>
+            <span>Request type *</span>
+            <select name="request_type" required>
+              <option value="">Select one</option>
+              <option>Installation help</option>
+              <option>Bug report</option>
+              <option>Layout/UX issue</option>
+              <option>Performance issue</option>
+              <option>App compatibility</option>
+              <option>Other</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Priority</span>
+            <select name="priority">
+              <option>Normal</option>
+              <option>High</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          <span>Issue details *</span>
+          <textarea name="message" placeholder="Describe steps to reproduce, expected result, and actual result." required></textarea>
+        </label>
+
+        <div class="grid g2">
+          <label>
+            <span>Affected page URL</span>
+            <input type="url" name="page_url" placeholder="https://your-store.com/products/...">
+          </label>
+
+          <label>
+            <span>Browser / Device</span>
+            <input type="text" name="environment" placeholder="Chrome 122, iPhone 15, Windows 11">
+          </label>
+        </div>
+
+        <label>
+          <span>Consent *</span>
+          <select name="consent" required>
+            <option value="">Select one</option>
+            <option value="yes">I agree to be contacted regarding this support request</option>
+          </select>
+        </label>
+
+        <div class="actions">
+          <button type="submit">Send Support Request</button>
+          <button type="reset" class="btn-muted">Clear Form</button>
+        </div>
+      </form>
+
+      <p class="note small" style="margin-top:14px">
+        Privacy: data submitted here is used only for support and issue resolution.
+      </p>
+    </section>
+
+    <section class="card" style="margin-top:14px">
+      <h3>Alternative Contact</h3>
+      <p>Email: <a href="mailto:support@butterfly-ai-gadgets.com">support@butterfly-ai-gadgets.com</a></p>
+      <p>Documentation: <a href="/theme-documentation.html">Open Documentation</a></p>
+    </section>
+  </div>
+</body>
+</html>
